@@ -1,0 +1,91 @@
+.standings-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 200px);
+}
+
+.standings-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 1000px;
+}
+
+.standings-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.standings-header h2 {
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.standings-header h3 {
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.standings-tabs {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.tab-btn {
+  padding: 0.5rem 1.5rem;
+  border: 2px solid #667eea;
+  background: white;
+  color: #667eea;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.tab-btn.active {
+  background: #667eea;
+  color: white;
+}
+
+.tab-btn:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.standings-table th,
+.standings-table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.standings-table th {
+  background: #f5f5f5;
+  font-weight: 600;
+  color: #555;
+}
+
+.standings-table tbody tr {
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.standings-table tbody tr:hover {
+  background: #f9f9f9;
+}

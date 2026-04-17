@@ -1,0 +1,105 @@
+.participants-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 200px);
+}
+
+.participants-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 1000px;
+}
+
+.participants-card h2 {
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.info-text {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.players-list {
+  margin-bottom: 1.5rem;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.players-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 100px 1fr;
+  gap: 1rem;
+  padding: 0.75rem;
+  background: #f5f5f5;
+  font-weight: 600;
+  color: #555;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+.player-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 100px 1fr;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.player-row input,
+.player-row select {
+  padding: 0.75rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: border-color 0.3s;
+}
+
+.player-row input:focus,
+.player-row select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.player-row select:disabled {
+  background: #f5f5f5;
+  color: #999;
+}
+
+.teams-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.team-status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.team-status-badge.available {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.team-status-badge.full {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.player-row select.empty-select {
+  color: #999;
+}
+
+.player-row select option[value=""] {
+  color: #999;
+}

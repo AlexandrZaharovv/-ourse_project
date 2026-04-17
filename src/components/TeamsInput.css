@@ -1,0 +1,60 @@
+.teams-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 200px);
+  }
+  
+  .teams-card {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+  }
+  
+  .teams-card h2 {
+    margin-bottom: 0.5rem;
+    color: #333;
+  }
+  
+  .info-text {
+    color: #666;
+    margin-bottom: 1.5rem;
+  }
+  
+  .teams-list {
+    margin-bottom: 1.5rem;
+    max-height: 500px;
+    overflow-y: auto;
+  }
+  
+  .team-row {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    background: #f9f9f9;
+    border-radius: 8px;
+  }
+  
+  .team-label {
+    font-weight: 600;
+    color: #667eea;
+  }
+  
+  .team-input {
+    padding: 0.75rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+  }
+  
+  .team-input:focus {
+    outline: none;
+    border-color: #667eea;
+  }
